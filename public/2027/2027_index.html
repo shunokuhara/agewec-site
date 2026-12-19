@@ -3,10 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AGEWEC 2027 in 伊勢 | AIと創る伊勢の魅力</title>
+  <title>AGEWEC 2027 in 伊勢 | AIと創る、伊勢の新しい魅力</title>
   <meta name="description" content="AGEWEC 2027 (Ise): a public project to express the charm of Ise in short tourism videos created with AI agents. In cooperation with KICSS 2027." />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/theme-2027.css" />
+  <style>
+    .ise-entry { margin: 1.8rem 0; padding: 1.3rem clamp(16px,3vw,32px); border-left: 4px solid #ae7e20; background:#f8f6ee; }
+    .ise-entry h3, .ise-rights h3 { margin:0; color:#183c2c; font-size:clamp(20px,2.4vw,27px); line-height:1.5; }
+    .ise-entry p, .ise-rights p, .ise-rights ul { margin:.75rem 0 0; font-size:1rem; line-height:1.85; color:#32443c; max-width: 62rem; }
+    .ise-rights { margin-top:2rem; border-top:1px solid #bccdc3; padding-top:2rem; }
+    .ise-rights ul { padding-left:1.4rem; list-style:disc; }
+    .ise-rights li::marker { color:#85621d; }
+    .ise-rights a, #competition a.ise-link { color:#18563d; text-underline-offset:.2em; text-decoration:underline; }
+  </style>
 </head>
 <body>
   <header class="hero" id="home">
@@ -21,7 +30,7 @@
       <div class="navlinks">
         <a href="#theme" data-ja="テーマ" data-en="Theme">テーマ</a>
         <a href="#competition" data-ja="募集内容" data-en="What to make">募集内容</a>
-        <a href="#why" data-ja="なぜ伊勢" data-en="Why Ise">なぜ伊勢</a>
+        <a href="#why" data-ja="題材例" data-en="Story ideas">題材例</a>
         <a href="#judging" data-ja="審査・表彰" data-en="Judging & Awards">審査・表彰</a>
         <a href="#partners" data-ja="主催・後援" data-en="Organizers">主催・後援</a>
         <button class="lang" onclick="toggleLang()" aria-label="Toggle language">JA / EN</button>
@@ -35,11 +44,11 @@
       <p class="eyebrow" data-ja="KICSS 2027 連携企画" data-en="In cooperation with KICSS 2027">KICSS 2027 連携企画</p>
 
       <div class="headline">
-        <span data-ja="AIで伝える" data-en="Show Ise in">AIで伝える</span><br />
-        <span data-ja="伊勢の60秒" data-en="60 seconds with AI">伊勢の60秒</span>
+        <span data-ja="AIエージェントと創る" data-en="Discover Ise with AI agents">AIエージェントと創る</span><br />
+        <span data-ja="伊勢の新しい魅力" data-en="A fresh perspective on Ise">伊勢の新しい魅力</span>
       </div>
-      <p class="description" data-ja="AIエージェントや生成AIを使った伊勢市の観光PR動画コンテストです。学生をはじめ、どなたでも応募できます。" data-en="Create a tourism video for Ise using AI agents or generative AI. Students and the general public are welcome.">
-        AIエージェントや生成AIを使った伊勢市の観光PR動画コンテストです。学生をはじめ、どなたでも応募できます。
+      <p class="description" data-ja="AIエージェントや生成AIを使った伊勢市の観光PR動画コンテストです。学生をはじめ、どなたでも参加できます。" data-en="Create a tourism video for Ise using AI agents or generative AI. Students and the general public are welcome.">
+        AIエージェントや生成AIを使った伊勢市の観光PR動画コンテストです。学生をはじめ、どなたでも参加できます。
       </p>
 
       <div class="buttons">
@@ -53,7 +62,7 @@
         <div class="meta-item"><span class="icon">⌖</span><span data-ja="開催地：伊勢市" data-en="Ise, Japan">開催地：伊勢市</span></div>
         <div class="meta-item"><span class="icon">✦</span><span data-ja="KICSS 2027 連携" data-en="with KICSS 2027">KICSS 2027 連携</span></div>
         <div class="meta-item"><span class="icon">◎</span><span data-ja="伊勢市に後援を要請中" data-en="Support requested from Ise City">伊勢市に後援を要請中</span></div>
-        <div class="meta-item"><span class="icon">▣</span><span data-ja="日程・詳細は調整中" data-en="Dates & details TBD">日程・詳細は調整中</span></div>
+        <div class="meta-item"><span class="icon">▣</span><span data-ja="2027年5月または6月に応募受付開始予定" data-en="Entries expected to open in May or June 2027">2027年5月または6月に応募受付開始予定</span></div>
       </div>
     </div>
   </header>
@@ -61,13 +70,17 @@
   <main>
     <section id="theme" class="section">
       <p class="section-kicker">Theme 2027</p>
-      <h2 data-ja="AIエージェントと創る、伊勢市の魅力" data-en="Showcase Ise City with AI agents">AIエージェントと創る、伊勢市の魅力</h2>
+      <h2 data-ja="AIエージェントと創る、伊勢の新しい魅力" data-en="Showcase Ise City with AI agents">AIエージェントと創る、伊勢の新しい魅力</h2>
       <p data-ja="2027年のテーマは「伊勢市」です。伊勢市の文化や風景、食、祈りの中から、あなたが伝えたい魅力を選び、AIを活用して60秒程度の観光PR動画にしてください。" data-en="The 2027 theme is Ise City. Choose a story from the city’s culture, landscapes, food or spiritual traditions and use AI to create a tourism video of about 60 seconds.">2027年のテーマは「伊勢市」です。伊勢市の文化や風景、食、祈りの中から、あなたが伝えたい魅力を選び、AIを活用して60秒程度の観光PR動画にしてください。</p>
     </section>
 
     <section id="competition" class="section compact">
       <p class="section-kicker">What to make</p>
       <h2 data-ja="60秒の観光PR動画を、AIで。" data-en="A 60-second tourism PR video, made with AI.">60秒の観光PR動画を、AIで。</h2>
+      <div class="ise-entry">
+        <h3 data-ja="応募受付は2027年5月または6月に開始予定です。" data-en="We plan to open entries in May or June 2027.">応募受付は2027年5月または6月に開始予定です。</h3>
+        <p data-ja="現在掲載している募集内容は暫定版です。応募受付開始までに、応募要件や提出書類、作品の利用条件などが変更となる場合があります。応募の際は、本ページで公表する最新の募集要項をご確認ください。" data-en="These guidelines are provisional. Entry requirements, supporting documents and terms of use may change before submissions open. Please check the latest guidelines on this page before entering.">現在掲載している募集内容は暫定版です。応募受付開始までに、応募要件や提出書類、作品の利用条件などが変更となる場合があります。応募の際は、本ページで公表する最新の募集要項をご確認ください。</p>
+      </div>
       <div class="cards">
         <article class="card">
           <h3 data-ja="つくるもの" data-en="The work">つくるもの</h3>
@@ -75,28 +88,43 @@
         </article>
         <article class="card">
           <h3 data-ja="対象" data-en="Who can join">対象</h3>
-          <p data-ja="学生を中心に、どなたでも応募できます。写真等の制作素材は、運営側から提供する予定です。" data-en="Open to everyone, with students at the center. Materials such as photos are planned to be provided by the organizers.">学生を中心に、どなたでも応募できます。写真等の制作素材は、運営側から提供する予定です。</p>
+          <p data-ja="学生をはじめ、どなたでも応募できます。提供できる写真や映像とその利用条件は、決まり次第お知らせします。" data-en="Everyone is welcome to enter, including students. We will announce which photos and videos will be available and how they may be used.">学生をはじめ、どなたでも応募できます。提供できる写真や映像とその利用条件は、決まり次第お知らせします。</p>
         </article>
         <article class="card">
           <h3 data-ja="提出するもの" data-en="What to submit">提出するもの</h3>
           <p data-ja="完成動画に加えて、使用したAIツールとワークフロー説明を提出します。応募作品の活用条件（著作権の扱い等）は、別途定める応募要項でご案内します。" data-en="The finished video, plus the AI tools used and a workflow description. Conditions for using submitted works (including how copyright is handled) will be provided in separate entry guidelines.">完成動画に加えて、使用したAIツールとワークフロー説明を提出します。応募作品の活用条件（著作権の扱い等）は、別途定める応募要項でご案内します。</p>
+          <a class="ise-link" href="#permissions"><span data-ja="伊勢神宮に関する許可書類について" data-en="Documentation for Ise Jingu">伊勢神宮に関する許可書類について</span></a>
         </article>
+      </div>
+      <div id="permissions" class="ise-rights">
+        <h3 data-ja="伊勢神宮に関する素材の使用およびAI生成について" data-en="Use of materials and AI-generated depictions of Ise Jingu">伊勢神宮に関する素材の使用およびAI生成について</h3>
+        <p data-ja="伊勢神宮に関する写真・映像・イラスト等の使用、または生成AIによる伊勢神宮の描写・生成・再現を行う場合は、以下の該当する行為について、事前に神宮司庁の許可を取得してください。" data-en="If you use photographs, footage, illustrations or other materials related to Ise Jingu, or depict, generate or recreate Ise Jingu using generative AI, obtain prior permission from the Jingu Administration Office for each applicable use below.">伊勢神宮に関する写真・映像・イラスト等の使用、または生成AIによる伊勢神宮の描写・生成・再現を行う場合は、以下の該当する行為について、事前に神宮司庁の許可を取得してください。</p>
+        <ul>
+          <li data-ja="写真・映像・イラスト等の使用" data-en="Use of photographs, video footage, illustrations or other materials">写真・映像・イラスト等の使用</li>
+          <li data-ja="生成AIによる描写・生成・再現" data-en="Depiction, generation or recreation using generative AI">生成AIによる描写・生成・再現</li>
+          <li data-ja="AIによる加工・編集" data-en="AI processing and editing">AIによる加工・編集</li>
+          <li data-ja="本コンテストへの応募および審査" data-en="Submission to and judging in this contest">本コンテストへの応募および審査</li>
+          <li data-ja="インターネット上での一般公開（Webサイト、SNS、動画配信サービス等）" data-en="Public release online, including on websites, social media and video platforms">インターネット上での一般公開（Webサイト、SNS、動画配信サービス等）</li>
+          <li data-ja="主催者、後援団体および連携団体による観光PR・広報への二次利用" data-en="Reuse by the organizers, supporting organizations and partners for tourism promotion and publicity">主催者、後援団体および連携団体による観光PR・広報への二次利用</li>
+        </ul>
+        <p data-ja="応募時には、上記の該当する行為について神宮司庁の許可内容および許可範囲を明示した書類（許可書の写し、許諾メールのPDF等）を提出してください。" data-en="When entering, submit documentation such as a copy of the permit or a PDF of the approval email clearly stating which uses the Jingu Administration Office has authorized and the scope of that permission.">応募時には、上記の該当する行為について神宮司庁の許可内容および許可範囲を明示した書類（許可書の写し、許諾メールのPDF等）を提出してください。</p>
+        <p data-ja="許可書等に明記されていない利用については、許可が得られていないものとして取り扱います。" data-en="For this contest, any use not explicitly listed in the documentation will be treated as unauthorized.">許可書等に明記されていない利用については、許可が得られていないものとして取り扱います。</p>
+        <p data-ja="許可内容が確認できない場合は、審査対象外とします。" data-en="Entries will be excluded from judging if the permissions cannot be verified.">許可内容が確認できない場合は、審査対象外とします。</p>
       </div>
     </section>
 
     <section id="why" class="section split">
       <div>
-        <p class="section-kicker">Why Ise?</p>
-        <h2 data-ja="祈りと海と、新しい表現が出会う場所。" data-en="Where prayer, the sea, and new expression meet.">祈りと海と、新しい表現が出会う場所。</h2>
-        <p data-ja="朝の参道、川面に映る蔵、湯気の立つ伊勢うどん。あなたなら、伊勢のどんな一瞬を切り取りますか？" data-en="A shrine path at dawn, riverside warehouses reflected in the water, a steaming bowl of Ise udon. Which moment in Ise would you capture?">朝の参道、川面に映る蔵、湯気の立つ伊勢うどん。あなたなら、伊勢のどんな一瞬を切り取りますか？</p>
+        <p class="section-kicker">Story ideas</p>
+        <h2 data-ja="伊勢市のどんな物語を伝えますか？" data-en="What story will you tell about Ise City?">伊勢市のどんな物語を伝えますか？</h2>
+        <p data-ja="ここで紹介するのは題材の一例です。伊勢市の魅力が伝わる題材を自由に選んでください。" data-en="These are starting points. Choose any subject that captures the appeal of Ise City.">ここで紹介するのは題材の一例です。伊勢市の魅力が伝わる題材を自由に選んでください。</p>
+        <a class="ise-link" href="#permissions"><span data-ja="伊勢神宮に関する素材の使用・AI生成の応募条件を見る" data-en="See the entry rules for Ise Jingu imagery and AI generation">伊勢神宮に関する素材の使用・AI生成の応募条件を見る</span></a>
       </div>
       <ul class="criteria-list">
-        <li data-ja="伊勢神宮と神宮の森" data-en="Ise Jingu and its sacred forest">伊勢神宮と神宮の森</li>
-        <li data-ja="おかげ横丁" data-en="Okage Yokocho">おかげ横丁</li>
-        <li data-ja="二見浦の夫婦岩" data-en="The Wedded Rocks of Futamiura">二見浦の夫婦岩</li>
-        <li data-ja="五十鈴川の清流" data-en="The clear waters of the Isuzu River">五十鈴川の清流</li>
-        <li data-ja="伊勢うどんと郷土の味" data-en="Ise udon and local flavors">伊勢うどんと郷土の味</li>
-        <li data-ja="河崎の蔵と川沿いの町並み" data-en="Historic warehouses along the river in Kawasaki">河崎の蔵と川沿いの町並み</li>
+        <li><strong data-ja="お木曳（おきひき）行事" data-en="Okihiki festival">お木曳（おきひき）行事</strong><div style="font-weight:400;line-height:1.75;margin-top:.4em"><span data-ja="式年遷宮の御用材を曳く人々。そろいの法被や掛け声から、世代を超えて続く町のつながりを描いてみませんか。" data-en="Follow the teams hauling timber for the rebuilding of Ise Jingu. What do their matching festival coats and rhythmic calls tell us about ties across generations?">式年遷宮の御用材を曳く人々。そろいの法被や掛け声から、世代を超えて続く町のつながりを描いてみませんか。</span></div></li>
+        <li><strong data-ja="二見（ふたみ）｜海辺の風景" data-en="Futami • The coast">二見（ふたみ）｜海辺の風景</strong><div style="font-weight:400;line-height:1.75;margin-top:.4em"><span data-ja="伊勢志摩国立公園の二見浦。夜明けの光と波の音を手がかりに、夫婦岩のある海辺の朝を伝えてみませんか。" data-en="Capture a morning by the Wedded Rocks on the Futamiura coast in Ise-Shima National Park, using the changing light and the sound of waves.">伊勢志摩国立公園の二見浦。夜明けの光と波の音を手がかりに、夫婦岩のある海辺の朝を伝えてみませんか。</span></div></li>
+        <li><strong data-ja="朝熊（あさま）｜山と祈り" data-en="Asama • Mountain pilgrimage">朝熊（あさま）｜山と祈り</strong><div style="font-weight:400;line-height:1.75;margin-top:.4em"><span data-ja="朝熊山を登り、金剛證寺を訪ね、山頂から海を望む。参詣の歴史と山の風景を、旅人の目線でたどってみませんか。" data-en="Climb Mount Asama, visit Kongoshoji Temple and look out to sea. Trace the history of pilgrimage through a traveler’s eyes.">朝熊山を登り、金剛證寺を訪ね、山頂から海を望む。参詣の歴史と山の風景を、旅人の目線でたどってみませんか。</span></div></li>
+        <li><strong data-ja="河崎（かわさき）｜商人の町" data-en="Kawasaki • A merchant town">河崎（かわさき）｜商人の町</strong><div style="font-weight:400;line-height:1.75;margin-top:.4em"><span data-ja="勢田川沿いに残る蔵や伊勢河崎商人館を手がかりに、かつての商いと今の暮らしを一つの物語にしてみませんか。" data-en="Use the warehouses along the Seta River and the Ise Kawasaki Merchant Museum to connect the town’s trading past with daily life today.">勢田川沿いに残る蔵や伊勢河崎商人館を手がかりに、かつての商いと今の暮らしを一つの物語にしてみませんか。</span></div></li>
       </ul>
     </section>
 
@@ -123,7 +151,7 @@
 
   <footer>
     <strong>AGEWEC 2027 in 伊勢</strong><br />
-    <span data-ja="AIエージェントと創る、伊勢市の魅力" data-en="Showcase Ise City with AI agents">AIエージェントと創る、伊勢市の魅力</span>
+    <span data-ja="AIエージェントと創る、伊勢の新しい魅力" data-en="Showcase Ise City with AI agents">AIエージェントと創る、伊勢の新しい魅力</span>
   </footer>
 
   <script src="/script.js"></script>
